@@ -1,0 +1,16 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/dstringstream
+dstringstream.so
+dstringstream.dylib
+dstringstream.dll
+dstringstream.a
+dstringstream.lib
+dstringstream-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
